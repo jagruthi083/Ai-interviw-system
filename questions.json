@@ -1,0 +1,19 @@
+{
+  "Python": [
+    "What is Python?",
+    "Explain OOP in Python",
+    "What is a list in Python?"
+  ],
+
+  "AI": [
+    "What is Artificial Intelligence?",
+    "Explain Machine Learning",
+    "What is Deep Learning?"
+  ],
+
+  "Web": [
+    "What is HTML?",
+    "Explain REST API",
+    "What is JavaScript?"
+  ]
+}
